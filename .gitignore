@@ -1,0 +1,49 @@
+# Node modules in root AND in subfolders (backend, frontend, etc.)
+node_modules/
+**/node_modules/
+
+# Build outputs (backend or frontend frameworks)
+dist/
+**/dist/
+build/
+**/build/
+out/
+**/out/
+
+# Environment files anywhere
+.env
+*.env
+**/*.env
+*.env.*
+**/*.env.*
+
+# Logs
+logs/
+*.log
+**/*.log
+
+# Editor stuff
+.vscode/
+*.swp
+.DS_Store
+.idea/
+
+# Lockfiles for other package managers you don't use
+pnpm-lock.yaml
+yarn.lock
+
+# Temp system junk
+tmp/
+temp/
+*.pid
+*.seed
+*.pid.lock
+
+# Framework-specific caches (catch both backend & frontend)
+.cache/
+**/.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.svelte-kit/
+.remix/
