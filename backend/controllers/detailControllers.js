@@ -1,7 +1,7 @@
 const Detail = require("../models/detailModels")
 
 exports.getDetail = async (req, res) => {
-    const { token } = req.body
+    const { token } = req.query
     try{
         const result = await Detail.getDetailsFromToken(token)
         if(!result) return res.status(401).json({ error: "Invalid token" })

@@ -1,7 +1,7 @@
 const Users = require("../models/userModels")
 
 exports.loginUser = async (req, res) => {
-    const { email, password } = req.body
+    const { email, password } = req.query
     try{
         const user = await Users.loginAccount(email, password)
         if(!user) return res.status(401).json({ error: "Invalid credentials" })

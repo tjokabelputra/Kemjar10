@@ -5,15 +5,17 @@ function navbarLoged({ page }){
     const navigate = useNavigate()
 
     const handleDashboard = () => {
-        navigate("/citizen/dashboard")
+      navigate("/citizen/dashboard")
     }
 
     const handleDetail = () => {
-        navigate("/citizen/detail")
+      navigate("/citizen/detail")
     }
 
     const handleLogOut = () => {
-        navigate("/citizen/login")
+      localStorage.removeItem("full_name")
+      localStorage.removeItem("token")
+      navigate("/citizen/login")
     }
 
     return (
